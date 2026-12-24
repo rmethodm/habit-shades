@@ -2,26 +2,75 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Habit Shades support</title>
 <meta name="description" content="Help with Habit Shades.">
+<meta name="theme-color" content="#faf9f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0d" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+<div class="page">
+<header class="top">
+<a class="brand" href="../"><img src="../icon.png" alt="" width="32" height="32">Habit Shades</a>
+<nav aria-label="Main"><a href="../privacy/">Privacy</a><a href="../support/" aria-current="page">Support</a></nav>
+</header>
 <main>
-<div class="strip" aria-hidden="true"><span style="background:#e8b23a"></span><span style="background:#3f7fbf"></span><span style="background:#d9534f"></span><span style="background:#4fa37a"></span><span style="background:#8e4e8a"></span><span style="background:#e07a52"></span><span style="background:#2a9d9f"></span><span style="background:#5a5fc8"></span></div>
+<section class="hero" style="--c:var(--coral)">
+<div class="shades" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="hero-text">
 <h1>Support</h1>
-<p>For help or feedback, get in touch and include your iPhone model and iOS version.</p>
-<p>Email: rmethodm@outlook.com</p>
+<p class="lead">For help or feedback, get in touch and include your iPhone model and iOS version.</p>
+<a class="button" href="mailto:rmethodm@outlook.com?subject=Habit%20Shades%20support">Email rmethodm@outlook.com</a>
+</div>
+</section>
+<div class="deck">
+<section class="card answer" style="--c:var(--poppy)">
+<div class="card-text">
 <h2>How do I check in?</h2>
 <p>Tap a habit’s colored area. For a counted habit, each tap adds one. Hold it to enter an exact number.</p>
+</div>
+<div class="pic" aria-hidden="true">
+<div class="mini"><span><b>Make the bed</b><small>Daily</small></span><i class="chip" style="--h:var(--saffron)"><svg viewBox="0 0 20 20"><path d="M4 11l4 4 8-10"/></svg></i></div>
+<div class="mini"><span><b>Glasses of water</b><small>3 of 8</small></span><i class="count" style="--h:var(--poppy)"><i></i><i></i><i></i><i style="--o:36%"></i><i style="--o:31%"></i><i style="--o:26%"></i><i style="--o:22%"></i><i style="--o:17%"></i></i></div>
+</div>
+</section>
+<section class="card answer" style="--c:var(--lake)">
+<div class="card-text">
 <h2>Reminders don’t appear</h2>
 <p>Open iPhone Settings, find Habit Shades, and make sure notifications are allowed.</p>
+</div>
+<div class="pic" aria-hidden="true">
+<div class="mini"><span><b>Allow Notifications</b><small>Habit Shades</small></span><i class="switch"></i></div>
+</div>
+</section>
+<section class="card answer" style="--c:var(--fern)">
+<div class="card-text">
 <h2>The widget is empty</h2>
 <p>Open the app once after installing it, then check the widget again.</p>
+</div>
+<div class="pic" aria-hidden="true">
+<div class="widget"><p><span>Today</span><span>2 of 4</span></p><div class="bar"><i style="--h:var(--lake)"></i><i style="--h:var(--fern)"></i><i></i><i></i></div><div class="mini"><span><b>Morning walk</b></span><i class="chip" style="--h:var(--lake);--k:#fff"><svg viewBox="0 0 20 20"><path d="M4 11l4 4 8-10"/></svg></i></div><div class="mini"><span><b>Practice Spanish</b></span><i class="chip" style="--h:var(--fern)"><svg viewBox="0 0 20 20"><path d="M4 11l4 4 8-10"/></svg></i></div></div>
+</div>
+</section>
+<section class="card answer" style="--c:var(--plum)">
+<div class="card-text">
 <h2>How do I bring back an archived habit?</h2>
 <p>On Today, tap Archived, open the habit and restore it. Its history comes back with it.</p>
-<nav><a href="../">Habit Shades</a><a href="../privacy/">Privacy policy</a><a href="../support/">Support</a></nav>
+</div>
+<div class="pic" aria-hidden="true">
+<div class="archived"><span>Archived · 1</span><span>⌃</span></div>
+<div class="mini"><span><b>Stretch breaks</b></span><span style="flex:none">→</span></div>
+</div>
+</section>
+</div>
 </main>
+<footer>
+<p>Small steps. A better you.</p>
+<nav aria-label="Footer"><a href="../privacy/">Privacy policy</a><a href="../support/">Support</a></nav>
+</footer>
+</div>
 </body>
 </html>

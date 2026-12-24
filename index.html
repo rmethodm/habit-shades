@@ -2,17 +2,38 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Habit Shades</title>
 <meta name="description" content="A calm daily habit tracker for iPhone.">
+<meta name="theme-color" content="#faf9f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0d" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="./icon.png">
+<link rel="apple-touch-icon" href="./icon.png">
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+<div class="page">
+<header class="top">
+<a class="brand" href="./"><img src="./icon.png" alt="" width="32" height="32">Habit Shades</a>
+<nav aria-label="Main"><a href="./privacy/">Privacy</a><a href="./support/">Support</a></nav>
+</header>
 <main>
-<div class="strip" aria-hidden="true"><span style="background:#e8b23a"></span><span style="background:#3f7fbf"></span><span style="background:#d9534f"></span><span style="background:#4fa37a"></span><span style="background:#8e4e8a"></span><span style="background:#e07a52"></span><span style="background:#2a9d9f"></span><span style="background:#5a5fc8"></span></div>
+<section class="hero">
+<div class="shades" aria-hidden="true"><i style="--c:var(--saffron)"></i><i style="--c:var(--lake)"></i><i style="--c:var(--poppy)"></i><i style="--c:var(--fern)"></i><i style="--c:var(--plum)"></i><i style="--c:var(--coral)"></i><i style="--c:var(--teal)"></i><i style="--c:var(--indigo)"></i></div>
+<div class="hero-text">
 <h1>Habit Shades</h1>
-<p>A short list of daily habits for iPhone, with quick check-ins and a color for each habit.</p>
-<nav><a href="./">Habit Shades</a><a href="./privacy/">Privacy policy</a><a href="./support/">Support</a></nav>
+<p class="lead">A short list of daily habits for iPhone, with quick check-ins and a color for each habit.</p>
+</div>
+</section>
+<div class="deck">
+<a class="card" href="./privacy/" style="--c:var(--lake)"><div class="card-text"><h2>Privacy policy</h2><p>How Habit Shades handles your data.</p></div></a>
+<a class="card" href="./support/" style="--c:var(--coral)"><div class="card-text"><h2>Support</h2><p>Help with Habit Shades.</p></div></a>
+</div>
 </main>
+<footer>
+<p>Small steps. A better you.</p>
+<nav aria-label="Footer"><a href="./privacy/">Privacy policy</a><a href="./support/">Support</a></nav>
+</footer>
+</div>
 </body>
 </html>
